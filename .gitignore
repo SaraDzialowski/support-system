@@ -1,0 +1,15 @@
+# Claude Code local tool/session config — not part of the project itself
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Video files were used to record a demo and are shared separately, not via git
+*.mp4
+*.webm

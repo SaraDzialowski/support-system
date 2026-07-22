@@ -1,0 +1,29 @@
+# compiled output
+/dist
+/node_modules
+
+# logs
+*.log
+npm-debug.log*
+
+# tests
+/coverage
+
+# env
+.env
+.env.local
+
+# The seeded sqlite database is intentionally committed (see README) so
+# evaluators can inspect real data without running `npm run seed` first.
+# Only ignore SQLite's transient sidecar files, never the .sqlite itself.
+/data/*.sqlite-journal
+/data/*.sqlite-wal
+/data/*.sqlite-shm
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# OS
+.DS_Store
